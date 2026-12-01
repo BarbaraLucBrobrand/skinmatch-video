@@ -4,6 +4,6 @@ SkinMatch is our student startup app, made for a university AI course. Answer 12
 
 Made by Barbara Łuć, Maja Kowalska, Barbara Kwiatkowska and Hanna Orzechowska. Cosmetic guidance, not medical advice.
 
-Try it: https://barbaralucbrobrand.github.io/SkinMatch-/
+Try it: https://barbaralucbrobrand.github.io/SkinMatch-/#welcome
 
 #skincare #AI #startup #beauty

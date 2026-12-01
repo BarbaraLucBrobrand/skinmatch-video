@@ -24,8 +24,8 @@ DUR = 1000 / 30  # TOTAL frames / FPS in src/theme.ts
 N = int(round(SR * DUR))
 OUT = Path('public/audio')
 
-VOICE = 'en-US-AvaNeural'  # warm, calm; try en-US-JennyNeural or en-GB-SoniaNeural
-RATE = '-6%'
+VOICE = 'en-GB-SoniaNeural'  # British, soft and calm; try en-US-AvaMultilingualNeural or en-US-JennyNeural
+RATE = '+0%'  # slowing TTS down makes it sound more robotic
 
 # (second the speech starts, text). Each line sits in its scene (see SCENES in src/theme.ts).
 LINES = [
@@ -93,10 +93,16 @@ def voiceover():
             print(f'  {start:5.2f}–{start + len(x) / SR - 0.15:5.2f} s  {text}')
             if at + len(x) > N:
                 print('  ! line runs past the end of the video')
-    # A touch of warmth and presence: gentle low cut, then soft-knee compression.
-    vo = vo - lowpass(vo, 90, 2)
-    level = smooth(np.abs(vo), 0.005, 0.15)
-    vo *= np.minimum(1, (0.25 / np.maximum(level, 1e-6)) ** 0.35)
+    # Keep it natural: gentle low cut, soften the codec's fizzy top end, then a small, short room
+    # so the voice doesn't sound like it was recorded in a vacuum. No heavy compression.
+    vo = vo - lowpass(vo, 80, 2)
+    vo = vo - 0.35 * (vo - lowpass(vo, 6500, 2))
+    t = np.arange(int(0.35 * SR)) / SR
+    room = rng.standard_normal(len(t)) * np.exp(-t / 0.07)
+    room = lowpass(room, 4000, 2)
+    room[: int(0.012 * SR)] = 0
+    room /= np.sqrt((room ** 2).sum())
+    vo = vo + 0.12 * fftconvolve(vo, room)[:N]
     return vo / np.abs(vo).max() * 0.89
 
 

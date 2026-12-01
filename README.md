@@ -49,7 +49,7 @@ The script answers the quiz as the example user (combination skin, shiny T-zone,
 `public/audio/soundtrack.wav` is played by `src/Video.tsx`. It is made by `scripts/make-audio.py`:
 
 - **Music:** a calm ambient piece (soft pad, bells and a light breeze, 72 bpm, D major) that the script generates itself, so there are no licensing issues. It fades in and out and drops by about 7 dB while the voice speaks.
-- **Voice:** a female narrator (Microsoft Edge neural voice `en-US-AvaNeural`), one line per scene. The lines and their start times are in `LINES` at the top of the script. You can change `VOICE` and `RATE` there too.
+- **Voice:** a British female narrator (Microsoft Edge neural voice `en-GB-SoniaNeural`, normal speed), one line per scene, with light processing so it sounds natural rather than compressed. The lines and their start times are in `LINES` at the top of the script. You can change `VOICE` and `RATE` there too.
 - The mix is set to -14 LUFS (the usual level for social video). `music.wav` and `voiceover.wav` are saved next to it as separate tracks.
 
 To change it:
