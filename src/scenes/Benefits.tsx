@@ -9,7 +9,7 @@ import { C, EASE, OVER, SAFE, SCENES, SERIF } from '../theme';
 const BENEFITS = [
   { Icon: DropIcon, text: 'Your skin type' },
   { Icon: WalletIcon, text: 'Your budget' },
-  { Icon: LeafIcon, text: '50 products, 13 brands' },
+  { Icon: LeafIcon, text: '50 products, 10 brands' },
 ];
 
 const CARD_H = 200;

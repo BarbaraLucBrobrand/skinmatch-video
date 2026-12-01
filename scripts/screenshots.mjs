@@ -14,6 +14,9 @@ const VIEWPORT = { width: 390, height: 844 };
 
 // Example user: combination skin, shiny T-zone, dark spots + blackheads, 200–350 PLN, full routine.
 // Values are option indexes in ../skinmatch/quiz.js.
+/** Today at 08:30 local time. */
+const MORNING = () => { const d = new Date(); d.setHours(8, 30, 0, 0); return d; };
+
 const ANSWERS = [
   { q: 1, pick: 'Shiny on forehead and nose' },
   { q: 2, pick: 'Only the T-zone' },
@@ -59,6 +62,8 @@ async function main() {
     serviceWorkers: 'block',
   });
   const page = await context.newPage();
+  // Film in the morning so Home shows "Good morning" and the Morning checklist, whatever the real time is.
+  await page.clock.setFixedTime(MORNING());
 
   // 1. Start screen
   await page.goto(APP);

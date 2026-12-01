@@ -41,28 +41,28 @@
     },
     "total": {
       "x": 24,
-      "y": 1692.390625,
+      "y": 1818.703125,
       "width": 342,
       "height": 62.390625
     },
     "budgetNote": {
       "x": 24,
-      "y": 1764.78125,
+      "y": 1891.09375,
       "width": 342,
       "height": 42
     },
-    "fullHeight": 2590,
-    "routineScroll": 1030.78125,
+    "fullHeight": 2508,
+    "routineScroll": 1157.09375,
     "text": {
       "profile": "Combination skin",
-      "total": "266.50 PLN",
+      "total": "179.91 PLN",
       "budget": "Fits your budget of 350 PLN. Products used morning and evening are counted once."
     }
   },
   "home": {
     "checkbox": {
       "x": 306,
-      "y": 308.25,
+      "y": 298.5,
       "width": 26,
       "height": 26
     },
@@ -70,13 +70,13 @@
       "x": 45,
       "y": 272,
       "width": 300,
-      "height": 98.5
+      "height": 79
     },
     "checklist": {
       "x": 24,
       "y": 187,
       "width": 342,
-      "height": 502.5
+      "height": 444
     }
   }
 }
