@@ -34,4 +34,4 @@ Track your routine every day
 00:00:28,800 --> 00:00:33,333
 Try SkinMatch: barbaralucbrobrand.github.io/SkinMatch-/#welcome
 Barbara Łuć · Maja Kowalska · Barbara Kwiatkowska · Hanna Orzechowska
-Cosmetic guidance, not medical advice.
+SkinMatch gives cosmetic guidance, not medical advice, and doesn't replace a dermatologist. Patch-test new products.

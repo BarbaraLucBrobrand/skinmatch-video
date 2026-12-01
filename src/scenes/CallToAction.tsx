@@ -7,6 +7,9 @@ import { C, EASE, OVER, SAFE, SANS } from '../theme';
 
 const CREDITS = ['Barbara Łuć · Maja Kowalska', 'Barbara Kwiatkowska · Hanna Orzechowska'];
 
+/** Same wording as DISCLAIMER.short in the app (content.js). */
+const DISCLAIMER = "SkinMatch gives cosmetic guidance, not medical advice, and doesn't replace a dermatologist. Patch-test new products.";
+
 // 29–33 s: logo, "Find your match" button, link, credits and the disclaimer.
 export const CallToAction: React.FC = () => {
   const f = useCurrentFrame() - OVER;
@@ -91,8 +94,8 @@ export const CallToAction: React.FC = () => {
               {line}
             </div>
           ))}
-          <div style={{ marginTop: 30, fontFamily: SANS, fontWeight: 400, fontSize: 24, color: C.cream, opacity: 0.75 }}>
-            Cosmetic guidance, not medical advice.
+          <div style={{ marginTop: 30, fontFamily: SANS, fontWeight: 400, fontSize: 24, lineHeight: 1.45, color: C.cream, opacity: 0.8 }}>
+            {DISCLAIMER}
           </div>
         </div>
       </AbsoluteFill>

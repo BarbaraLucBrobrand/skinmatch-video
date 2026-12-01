@@ -2,7 +2,9 @@ Don't know your skin type? You don't need to.
 
 SkinMatch is our student startup app, made for a university AI course. Answer 12 quick questions about how your skin behaves and it works out your skin type, then builds a morning and evening routine in about 3 minutes: 50 real products from 10 pharmacy and drugstore brands, like CeraVe, La Roche-Posay, The Ordinary and Ziaja, prices in PLN, within your budget.
 
-Made by Barbara Łuć, Maja Kowalska, Barbara Kwiatkowska and Hanna Orzechowska. Cosmetic guidance, not medical advice.
+Made by Barbara Łuć, Maja Kowalska, Barbara Kwiatkowska and Hanna Orzechowska.
+
+Disclaimer: SkinMatch is not medical advice and does not replace a dermatologist. If you have a skin condition, acne, irritation or any change in your skin that worries you, see a dermatologist or a doctor. Product information comes from manufacturers' and retailers' websites, not from user reviews, and may be incomplete or out of date, so always check the label. Every skin reacts differently: patch-test new products. The SkinMatch team is not responsible for any adverse reactions to the recommended products.
 
 Try it: https://barbaralucbrobrand.github.io/SkinMatch-/#welcome
 
