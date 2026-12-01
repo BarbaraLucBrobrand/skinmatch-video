@@ -1,0 +1,147 @@
+<title>SkinMatch Promo Video</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap">
+<style>
+  /* Layout: one centred column, the 4:5 video first, then the LinkedIn post to copy. Colours from src/theme.ts. */
+  :root {
+    --bg: #F7F1E8;      /* cream */
+    --fg: #3A2A25;      /* espresso */
+    --muted: #7A6660;
+    --accent: #D9849A;  /* deep pink */
+    --tint: #FCE8EC;
+    --surface: #FFFDF9;
+    --line: #E8DCCF;
+    --display: 'Fraunces', Georgia, 'Times New Roman', serif;
+    --body: 'Inter', -apple-system, system-ui, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #221915; --fg: #F4E9E0; --muted: #B9A69C; --accent: #E9A3B5; --tint: #3A2629; --surface: #2C211C; --line: #45362F;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #221915; --fg: #F4E9E0; --muted: #B9A69C; --accent: #E9A3B5; --tint: #3A2629; --surface: #2C211C; --line: #45362F;
+    color-scheme: dark;
+  }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--body);
+    font-size: 15px;
+    line-height: 1.55;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+  main {
+    max-width: 560px;
+    margin: 0 auto;
+    padding-block: 40px 56px;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+  }
+  header { display: flex; flex-direction: column; gap: 6px; }
+  .eyebrow {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  h1 {
+    margin: 0;
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: clamp(28px, 6vw, 38px);
+    line-height: 1.12;
+    text-wrap: balance;
+  }
+  .meta { margin: 0; color: var(--muted); font-size: 14px; }
+  video {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    aspect-ratio: 4 / 5;
+    border-radius: 18px;
+    background: #3A2A25;
+    box-shadow: 0 24px 60px rgba(58, 42, 37, 0.22);
+  }
+  .sound {
+    margin: -14px 0 0;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  section { display: flex; flex-direction: column; gap: 12px; }
+  .row { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  h2 { margin: 0; font-family: var(--display); font-weight: 500; font-size: 21px; }
+  button {
+    font: 500 14px var(--body);
+    color: var(--fg);
+    background: var(--tint);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 8px 16px;
+    cursor: pointer;
+  }
+  button:hover { border-color: var(--accent); }
+  button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  pre {
+    margin: 0;
+    padding: 18px 20px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    font: 14px/1.6 var(--body);
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+  a { color: var(--fg); text-decoration-color: var(--accent); }
+</style>
+
+<main>
+  <header>
+    <span class="eyebrow">LinkedIn · 4:5 · 33 s</span>
+    <h1>SkinMatch promo video</h1>
+    <p class="meta">With calm ambient music and a female voiceover introducing the app.</p>
+  </header>
+
+  <video src="skinmatch-linkedin.mp4" poster="skinmatch-linkedin-thumbnail.png" controls playsinline preload="metadata"></video>
+  <p class="sound">Press play to hear the music and voiceover.</p>
+
+  <section>
+    <div class="row">
+      <h2>LinkedIn post</h2>
+      <button id="copy" type="button">Copy text</button>
+    </div>
+    <pre id="post">Don't know your skin type? You don't need to.
+
+SkinMatch is our student startup app, made for a university AI course. Answer 12 quick questions about how your skin behaves and it works out your skin type, then builds a morning and evening routine in about 3 minutes: 50 real products from 13 brands (Korean skincare and The Ordinary), prices in PLN, within your budget.
+
+Made by Barbara Łuć, Maja Kowalska, Barbara Kwiatkowska and Hanna Orzechowska. Cosmetic guidance, not medical advice.
+
+Try it: <a href="https://claude.ai/artifact/8yb9m82vp3r4Uh8Nh3v8dE" target="_blank" rel="noopener">https://claude.ai/artifact/8yb9m82vp3r4Uh8Nh3v8dE</a>
+
+#skincare #AI #startup #beauty</pre>
+  </section>
+</main>
+
+<script>
+  const btn = document.getElementById('copy');
+  const post = document.getElementById('post');
+  btn.addEventListener('click', () => {
+    navigator.clipboard.writeText(post.innerText).then(() => {
+      btn.textContent = 'Copied';
+      setTimeout(() => { btn.textContent = 'Copy text'; }, 1800);
+    }).catch(() => {
+      const range = document.createRange();
+      range.selectNodeContents(post);
+      const sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+      btn.textContent = 'Text selected – press ⌘C';
+    });
+  });
+</script>

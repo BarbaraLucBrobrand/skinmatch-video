@@ -1,0 +1,27 @@
+{
+  "name": "skinmatch-video",
+  "version": "1.0.0",
+  "description": "SkinMatch 4:5 promo video for LinkedIn, built with Remotion",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "remotion studio",
+    "screens": "node scripts/screenshots.mjs",
+    "render": "remotion render SkinMatchLinkedIn out/skinmatch-linkedin.mp4",
+    "thumbnail": "remotion still SkinMatchLinkedIn out/skinmatch-linkedin-thumbnail.png --frame=150",
+    "srt": "node scripts/make-srt.mjs",
+    "check": "node scripts/check-frames.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.547",
+    "@remotion/google-fonts": "4.0.547",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.547"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.8",
+    "playwright": "1.65.1",
+    "typescript": "5.8.3"
+  }
+}
