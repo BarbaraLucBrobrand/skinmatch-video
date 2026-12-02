@@ -7,7 +7,7 @@
   "start": {
     "button": {
       "x": 24,
-      "y": 656,
+      "y": 612.6875,
       "width": 342,
       "height": 58
     }
@@ -51,12 +51,26 @@
       "width": 342,
       "height": 42
     },
-    "fullHeight": 2508,
+    "fullHeight": 2766,
     "routineScroll": 1157.09375,
     "text": {
       "profile": "Combination skin",
       "total": "179.91 PLN",
       "budget": "Fits your budget of 350 PLN. Products used morning and evening are counted once."
+    }
+  },
+  "card": {
+    "send": {
+      "x": 24,
+      "y": 719.90625,
+      "width": 342,
+      "height": 52
+    },
+    "save": {
+      "x": 24,
+      "y": 781.90625,
+      "width": 342,
+      "height": 52
     }
   },
   "home": {
@@ -78,5 +92,20 @@
       "width": 342,
       "height": 444
     }
+  },
+  "chat": {
+    "chip": {
+      "x": 24,
+      "y": 379.5,
+      "width": 194.734375,
+      "height": 44
+    },
+    "answer": {
+      "x": 24,
+      "y": 376,
+      "width": 300.953125,
+      "height": 205
+    },
+    "answerText": "The Ordinary Azelaic Acid Suspension 10% is your serum – use it in the morning, every day. Press a few drops into clean skin before your moisturiser. Key ingredients: azelaic acid 10%. 30 ml, 59.20 PLN."
   }
 }

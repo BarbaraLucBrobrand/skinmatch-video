@@ -30,9 +30,11 @@ export const SCENES = {
   profile: 360,
   routine: 510,
   benefits: 720,
-  cta: 870,
+  chat: 870,
+  card: 1035,
+  cta: 1200,
 } as const;
-export const TOTAL = 1000;
+export const TOTAL = 1335;
 
 /** Smooth "expo out" used for zooms, pans and text. */
 export const EASE = Easing.bezier(0.16, 1, 0.3, 1);

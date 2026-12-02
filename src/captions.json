@@ -7,9 +7,20 @@
       "to": 90,
       "anim": "line",
       "lines": [
-        { "text": "Don't know your", "style": "hook" },
-        { "text": "skin type?", "style": "hook", "delay": 9 },
-        { "text": "Most of us don't.", "style": "hookSub", "delay": 40 }
+        {
+          "text": "Don't know your",
+          "style": "hook"
+        },
+        {
+          "text": "skin type?",
+          "style": "hook",
+          "delay": 9
+        },
+        {
+          "text": "Most of us don't.",
+          "style": "hookSub",
+          "delay": 40
+        }
       ],
       "srt": "Don't know your skin type?\nMost of us don't."
     },
@@ -17,7 +28,13 @@
       "id": "tagline",
       "from": 134,
       "to": 180,
-      "lines": [{ "text": "Skincare that matches your skin", "style": "tagline", "highlight": "your skin" }]
+      "lines": [
+        {
+          "text": "Skincare that matches your skin",
+          "style": "tagline",
+          "highlight": "your skin"
+        }
+      ]
     },
     {
       "id": "step1",
@@ -25,8 +42,14 @@
       "to": 360,
       "card": true,
       "lines": [
-        { "text": "1. Answer 12 quick questions", "style": "head" },
-        { "text": "about how your skin behaves", "style": "sub" }
+        {
+          "text": "1. Answer 12 quick questions",
+          "style": "head"
+        },
+        {
+          "text": "about how your skin behaves",
+          "style": "sub"
+        }
       ]
     },
     {
@@ -35,8 +58,15 @@
       "to": 510,
       "card": true,
       "lines": [
-        { "text": "2. We work out your skin type", "style": "head" },
-        { "text": "no guessing", "style": "sub", "highlight": "no guessing" }
+        {
+          "text": "2. We work out your skin type",
+          "style": "head"
+        },
+        {
+          "text": "no guessing",
+          "style": "sub",
+          "highlight": "no guessing"
+        }
       ]
     },
     {
@@ -45,9 +75,19 @@
       "to": 720,
       "card": true,
       "lines": [
-        { "text": "3. Get your morning", "style": "head" },
-        { "text": "and evening routine", "style": "head" },
-        { "text": "within your budget", "style": "sub", "highlight": "your budget" }
+        {
+          "text": "3. Get your morning",
+          "style": "head"
+        },
+        {
+          "text": "and evening routine",
+          "style": "head"
+        },
+        {
+          "text": "within your budget",
+          "style": "sub",
+          "highlight": "your budget"
+        }
       ],
       "srt": "3. Get your morning and evening routine\nwithin your budget"
     },
@@ -57,19 +97,64 @@
       "to": 795,
       "card": true,
       "fadeOut": true,
-      "lines": [{ "text": "What you get", "style": "title" }]
+      "lines": [
+        {
+          "text": "What you get",
+          "style": "title"
+        }
+      ]
     },
     {
       "id": "track",
       "from": 797,
       "to": 870,
       "card": true,
-      "lines": [{ "text": "Track your routine every day", "style": "head", "highlight": "every day" }]
+      "lines": [
+        {
+          "text": "Track your routine every day",
+          "style": "head",
+          "highlight": "every day"
+        }
+      ]
+    },
+    {
+      "id": "chat",
+      "from": 873,
+      "to": 1035,
+      "card": true,
+      "lines": [
+        {
+          "text": "Ask SkinMatch",
+          "style": "head"
+        },
+        {
+          "text": "anything about your routine",
+          "style": "sub",
+          "highlight": "your routine"
+        }
+      ]
+    },
+    {
+      "id": "card",
+      "from": 1031,
+      "to": 1194,
+      "card": true,
+      "lines": [
+        {
+          "text": "Your SkinMatch card",
+          "style": "head"
+        },
+        {
+          "text": "save it, share it with friends",
+          "style": "sub",
+          "highlight": "with friends"
+        }
+      ]
     },
     {
       "id": "cta",
-      "from": 864,
-      "to": 1000,
+      "from": 1194,
+      "to": 1335,
       "lines": [],
       "srt": "Try SkinMatch: {link}\nBarbara Łuć · Maja Kowalska · Barbara Kwiatkowska · Hanna Orzechowska\nSkinMatch gives cosmetic guidance, not medical advice, and doesn't replace a dermatologist. Patch-test new products."
     }

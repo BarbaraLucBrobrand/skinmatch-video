@@ -7,6 +7,8 @@ import { Quiz } from './scenes/Quiz';
 import { Profile } from './scenes/Profile';
 import { Routine } from './scenes/Routine';
 import { Benefits } from './scenes/Benefits';
+import { Chat } from './scenes/Chat';
+import { ShareCard } from './scenes/ShareCard';
 import { CallToAction } from './scenes/CallToAction';
 import { C, OVER, SCENES, TOTAL } from './theme';
 
@@ -17,6 +19,8 @@ const ORDER: { key: keyof typeof SCENES; Scene: React.FC; enter: Enter; exitWhip
   { key: 'profile', Scene: Profile, enter: 'whip', exitWhip: true },
   { key: 'routine', Scene: Routine, enter: 'whip' },
   { key: 'benefits', Scene: Benefits, enter: 'fade' },
+  { key: 'chat', Scene: Chat, enter: 'fade' },
+  { key: 'card', Scene: ShareCard, enter: 'fade' },
   { key: 'cta', Scene: CallToAction, enter: 'fade' },
 ];
 

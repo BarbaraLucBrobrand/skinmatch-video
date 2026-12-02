@@ -27,11 +27,21 @@ within your budget
 What you get
 
 7
-00:00:26,567 --> 00:00:28,800
+00:00:26,567 --> 00:00:29,000
 Track your routine every day
 
 8
-00:00:28,800 --> 00:00:33,333
+00:00:29,100 --> 00:00:34,367
+Ask SkinMatch
+anything about your routine
+
+9
+00:00:34,367 --> 00:00:39,800
+Your SkinMatch card
+save it, share it with friends
+
+10
+00:00:39,800 --> 00:00:44,500
 Try SkinMatch: barbaralucbrobrand.github.io/SkinMatch-/#welcome
 Barbara Łuć · Maja Kowalska · Barbara Kwiatkowska · Hanna Orzechowska
 SkinMatch gives cosmetic guidance, not medical advice, and doesn't replace a dermatologist. Patch-test new products.

@@ -1,6 +1,6 @@
 # SkinMatch – LinkedIn promo video
 
-A 33-second, 4:5 (1080 × 1350, 30 fps) promo video for SkinMatch, built with [Remotion](https://www.remotion.dev/) from real screenshots of the app in `../skinmatch`.
+**SkinMatch final version**: a 44-second, 4:5 (1080 × 1350, 30 fps) promo video for SkinMatch, built with [Remotion](https://www.remotion.dev/) from real screenshots of the app in `../skinmatch`.
 
 ## Output (`out/`)
 
@@ -72,8 +72,8 @@ Put `skinmatch-promo.png` in `public/` and set `USE_PROMO_IMAGE = true` in `src/
 | --- | --- |
 | `src/theme.ts` | Brand colours, fonts (Fraunces, Inter), scene start times, easing |
 | `src/captions.json` | All caption text and timing (used by the video and the SRT) |
-| `src/Video.tsx` | Puts the 7 scenes in order with crossfade / whip transitions |
-| `src/scenes/` | One file per scene: Hook, LogoReveal, Quiz, Profile, Routine, Benefits, CallToAction |
+| `src/Video.tsx` | Puts the 9 scenes in order with crossfade / whip transitions |
+| `src/scenes/` | One file per scene: Hook, LogoReveal, Quiz, Profile, Routine, Benefits, Chat (Ask SkinMatch), ShareCard (the SkinMatch card), CallToAction |
 | `src/components/Phone.tsx` | Phone frame, camera push-ins, scrolling, tap indicator |
 | `src/components/Caption.tsx` | Word-by-word captions with the pink marker highlight |
 | `scripts/` | Screenshots (Playwright), SRT, frame check, soundtrack (`make-audio.py`) |

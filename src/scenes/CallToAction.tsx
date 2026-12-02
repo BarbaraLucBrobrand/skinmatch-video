@@ -10,7 +10,7 @@ const CREDITS = ['Barbara Łuć · Maja Kowalska', 'Barbara Kwiatkowska · Hanna
 /** Same wording as DISCLAIMER.short in the app (content.js). */
 const DISCLAIMER = "SkinMatch gives cosmetic guidance, not medical advice, and doesn't replace a dermatologist. Patch-test new products.";
 
-// 29–33 s: logo, "Find your match" button, link, credits and the disclaimer.
+// 40–44.5 s: logo, "Find your match" button, link, credits and the disclaimer.
 export const CallToAction: React.FC = () => {
   const f = useCurrentFrame() - OVER;
   const { fps } = useVideoConfig();

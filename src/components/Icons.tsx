@@ -29,3 +29,19 @@ export const LeafIcon: React.FC<{ size: number }> = ({ size }) => (
     <path d="M5 19c2.5-4 5.5-7 9-9" />
   </Base>
 );
+
+export const ShareIcon: React.FC<{ size: number }> = ({ size }) => (
+  <Base size={size}>
+    <path d="M12 15V4" />
+    <path d="M8 8l4-4 4 4" />
+    <path d="M6 11H5v9h14v-9h-1" />
+  </Base>
+);
+
+export const DownloadIcon: React.FC<{ size: number }> = ({ size }) => (
+  <Base size={size}>
+    <path d="M12 4v11" />
+    <path d="M7 10.5l5 5 5-5" />
+    <path d="M5 20h14" />
+  </Base>
+);

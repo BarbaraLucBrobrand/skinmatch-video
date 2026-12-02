@@ -32,6 +32,9 @@ const ANSWERS = [
   { q: 12, pick: ['Nothing'] },
 ];
 
+// The suggested question tapped in the chat scene.
+const CHAT_QUESTION = 'How do I use my serum?';
+
 const layout = { viewport: VIEWPORT, scale: 3 };
 
 const box = async (page, selector) => {
@@ -43,6 +46,13 @@ const box = async (page, selector) => {
 };
 
 const settle = (page, ms = 900) => page.waitForTimeout(ms);
+
+/** Box in viewport coordinates, for screenshots taken at the current scroll position. */
+const vbox = async (page, selector) => {
+  const b = await page.locator(selector).last().boundingBox();
+  if (!b) throw new Error(`Not on screen: ${selector}`);
+  return { x: b.x, y: b.y, width: b.width, height: b.height };
+};
 
 const shot = async (page, name, opts = {}) => {
   await page.screenshot({ path: new URL(`${name}.png`, OUT).pathname, ...opts });
@@ -136,8 +146,19 @@ async function main() {
   layout.result.text = routineText;
   console.log('result:', routineText);
 
-  // 5. Home checklist: save the routine, then tick the first step.
+  // 5. Save the routine: the SkinMatch card opens. Film the sheet, keep the card image itself,
+  //    then close it to land on Home.
   await page.click('[data-result="save"]');
+  await page.waitForSelector('.share-img');
+  await settle(page, 900);
+  layout.card = { send: await vbox(page, '[data-share="friends"]'), save: await vbox(page, '[data-share="save"]') };
+  await shot(page, '07-card-sheet');
+  const card = await page.locator('.share-img').getAttribute('src');
+  await writeFile(new URL('07-card.png', OUT), Buffer.from(card.split(',')[1], 'base64'));
+  console.log('saved 07-card.png');
+  await page.keyboard.press('Escape');
+
+  // Home checklist: tick the first step.
   await page.waitForSelector('.card-today');
   await settle(page);
   const tick = page.locator('[data-tick]').first();
@@ -151,6 +172,21 @@ async function main() {
   } else {
     console.log('No tickable step on Home – skipped 05-home-checklist');
   }
+
+  // 6. Ask SkinMatch: the chat with its suggested questions, then the answer to one of them.
+  await page.evaluate(() => { location.hash = '#chat'; });
+  await page.waitForSelector('#chat-input');
+  await settle(page);
+  const chip = page.locator('[data-ask]').filter({ hasText: CHAT_QUESTION }).first();
+  layout.chat = { chip: await vbox(page, `[data-ask="${CHAT_QUESTION}"]`) };
+  await shot(page, '06a-chat');
+  await chip.click();
+  await page.waitForSelector('.chat-msg.is-bot:not(.is-typing) + .chat-msg.is-user + .chat-msg.is-bot:not(.is-typing), .chat-msg.is-user + .chat-msg.is-bot:not(.is-typing)');
+  await settle(page, 1200);
+  layout.chat.answer = await vbox(page, '.chat-msg.is-bot');
+  layout.chat.answerText = (await page.locator('.chat-msg.is-bot p').last().textContent()).trim();
+  await shot(page, '06-chat-answer');
+  console.log('chat:', layout.chat.answerText);
 
   await writeFile(new URL('layout.json', OUT), JSON.stringify(layout, null, 2));
   console.log('saved layout.json');

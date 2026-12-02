@@ -20,7 +20,7 @@ from scipy.io import wavfile
 from scipy.signal import butter, fftconvolve, sosfilt
 
 SR = 48000
-DUR = 1000 / 30  # TOTAL frames / FPS in src/theme.ts
+DUR = 1335 / 30  # TOTAL frames / FPS in src/theme.ts
 N = int(round(SR * DUR))
 OUT = Path('public/audio')
 
@@ -35,7 +35,9 @@ LINES = [
     (12.5, 'We work out your skin type. No guessing.'),
     (17.6, 'Then get your morning and evening routine, picked within your budget.'),
     (24.4, 'Real products for your skin. And track your routine, every day.'),
-    (29.8, 'Find your match, with SkinMatch.'),
+    (29.4, 'Got a question? Ask SkinMatch. It knows your routine.'),
+    (34.9, 'Then save your SkinMatch card, and share it with your friends.'),
+    (40.6, 'Find your match, with SkinMatch.'),
 ]
 
 rng = np.random.default_rng(7)
@@ -106,7 +108,7 @@ def voiceover():
     return vo / np.abs(vo).max() * 0.89
 
 
-# ---------- music: 72 bpm, 10 bars = 33.3 s, D major, slow pad + soft bells ----------
+# ---------- music: 72 bpm, 13.4 bars = 44.5 s, D major, slow pad + soft bells ----------
 
 BPM = 72
 BEAT = 60 / BPM
@@ -118,7 +120,9 @@ CHORDS = [  # (first bar, bars, MIDI notes)
     (2, 2, [47, 54, 57, 61, 62]),  # Bm9
     (4, 2, [43, 50, 54, 57, 59]),  # Gmaj9
     (6, 2, [45, 52, 55, 59, 62]),  # A9sus4
-    (8, 2.2, [50, 57, 62, 64, 66, 69]),  # Dadd9, rings to the end
+    (8, 2, [50, 57, 61, 64, 66]),  # Dmaj9
+    (10, 2, [43, 50, 54, 57, 59]),  # Gmaj9
+    (12, 1.6, [50, 57, 62, 64, 66, 69]),  # Dadd9, rings to the end
 ]
 
 
